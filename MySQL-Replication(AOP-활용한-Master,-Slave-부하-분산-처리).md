@@ -38,5 +38,5 @@
 ## POST, PUT, DELETE는 Master 로 처리 AOP 로그
 ![2  POST, PUT, DELETE 는 Master DB 로그](https://github.com/user-attachments/assets/8413028f-46bc-40ac-b116-8f67ae487870)
 
- ## AOP 활용한 부하 분산 처리
+ ## AOP 활용한 부하 분산 처리 로직
 ![image](https://github.com/user-attachments/assets/237fa201-e0b1-44f2-928c-334dd958bb05)
