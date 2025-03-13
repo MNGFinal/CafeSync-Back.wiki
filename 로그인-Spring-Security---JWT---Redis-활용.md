@@ -71,3 +71,7 @@
 
 ## 서버에서 넘어온 로그인 정보 Redux에 저장하여 전역관리
 ![image](https://github.com/user-attachments/assets/87bc14d7-16d3-4c42-895f-6182df2fe435)
+
+## Redis Insight 를 통해 RefreshToken 조회 및 남은 시간 확인
+![image](https://github.com/user-attachments/assets/d1ce4ab0-85b2-49f7-977c-bfe3ca6a0a91)
+
